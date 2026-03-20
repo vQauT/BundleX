@@ -1,0 +1,12 @@
+{
+  "key.categories.bundlex.controls": "BundleX",
+  "key.bundlex.page_modifier": "Bundle Page Modifier",
+  "screen.bundlex.update_alert.mod_name": "BundleX",
+  "screen.bundlex.update_alert.title": "New Update Available",
+  "screen.bundlex.update_alert.line1": "A new update is available!",
+  "screen.bundlex.update_alert.line2": "Current: %1$s   Latest: %2$s",
+  "screen.bundlex.update_alert.line3": "Performance improvements and bug fixes included.",
+  "screen.bundlex.update_alert.line4": "Press Update to download now, or choose Later.",
+  "screen.bundlex.update_alert.button.update": "Update",
+  "screen.bundlex.update_alert.button.later": "Later"
+}

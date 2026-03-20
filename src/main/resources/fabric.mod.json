@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "bundlex",
+  "version": "${version}",
+  "name": "BundleX",
+  "description": "Shows all Bundle contents and enables mouse-wheel paging in tooltip.",
+  "icon": "assets/bundlex/icon.png",
+  "authors": [
+    "BundleX"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.bundlex.BundleXClient"
+    ]
+  },
+  "mixins": [
+    "bundlex.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "minecraft": ">=${minecraft_version}"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "key.categories.bundlex.controls": "BundleX",
+  "key.bundlex.page_modifier": "مفتاح صفحات الحزمة",
+  "screen.bundlex.update_alert.mod_name": "BundleX",
+  "screen.bundlex.update_alert.title": "يتوفر تحديث جديد",
+  "screen.bundlex.update_alert.line1": "يتوفر تحديث جديد الآن!",
+  "screen.bundlex.update_alert.line2": "الحالي: %1$s   الأحدث: %2$s",
+  "screen.bundlex.update_alert.line3": "يتضمن تحسينات أداء وإصلاحات للمشاكل.",
+  "screen.bundlex.update_alert.line4": "اضغط تحديث للتنزيل الآن، أو اختر لاحقًا.",
+  "screen.bundlex.update_alert.button.update": "تحديث",
+  "screen.bundlex.update_alert.button.later": "لاحقًا"
+}

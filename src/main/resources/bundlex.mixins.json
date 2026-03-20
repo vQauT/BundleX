@@ -1,0 +1,17 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.bundlex.mixin",
+  "refmap": "bundlex-refmap.json",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "BundleItemMixin",
+    "BundleContentsComponentMixin",
+    "BundleTooltipComponentMixin",
+    "HandledScreenMixin",
+    "TitleScreenMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
